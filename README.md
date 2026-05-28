@@ -61,4 +61,4 @@ Dimostrare competenze pratiche nella gestione di sistemi Linux attraverso utiliz
 
 ---
 
-*Christian Di Martino — 2026*
+*Christian Di Martino — 2025*
